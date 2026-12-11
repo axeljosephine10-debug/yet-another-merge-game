@@ -1,8 +1,8 @@
 class ContentPrestige {
     constructor() {
-        this.quantumFoam = new Decimal(0);
-        this.highestQuantumFoam = new Decimal(0);
-        this.bankedQuantumFoam = new Decimal(0);
+        this.quantumFoam = new Decimal(10000);
+        this.highestQuantumFoam = new Decimal(10000);
+        this.bankedQuantumFoam = new Decimal(100000000000000000000000000000000000);
         this.count = 0;
         this.upgrades = {
             fasterMergers: new PrestigeUpgrade("Faster Mergers", "Mergers spawn and move Faster",
